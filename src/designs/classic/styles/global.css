@@ -1,0 +1,243 @@
+/* NimOrb widget styles.
+
+   UI-01. Colour comes from RelayHall's published semantic tokens (--rh-*,
+   src/theme.ts), never from `prefers-color-scheme`: the OS colour scheme is
+   not the host's Theme, and treating it as one is what painted a pale panel
+   into a dark sidebar. Every token carries a fallback so an unstyled load is
+   still internally consistent rather than unreadable.
+
+   The compact sidebar widget paints NOTHING. An iframe whose html/body/root
+   are transparent lets the embedding page's own surface through, so the widget
+   is coherent with every host Theme — including Themes that do not exist yet —
+   without guessing a colour at all. The tokens are then only needed for the
+   affordances drawn ON that surface.
+
+   UI-02. In compact mode the reading is a single round button in the corner
+   and an overlay panel; there is no permanent text. */
+
+* { box-sizing: border-box }
+
+/* Every fallback below is a SYSTEM colour, never a dark literal. The tokens
+   are the answer whenever the host's stylesheet is there; when it is not — a
+   failed request, or a standalone `npm run dev` — the widget follows the
+   browser's own light/dark rather than asserting a palette it cannot know.
+   `color-scheme` is what makes Canvas/CanvasText follow the OS, and it is
+   declared on the reading rather than on :root ON PURPOSE: on the root element
+   it makes the browser paint the iframe's canvas (#121212 under a dark OS)
+   even though html and body are transparent, which would put back exactly the
+   opaque rectangle this change removes. Measured, not assumed — see the
+   `rendered corner pixels ARE the host rail` check in tests/dom-drill.mjs. */
+
+html, body, #root {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  font-family: var(--rh-font-body, system-ui, sans-serif);
+  background: transparent;
+  color: var(--rh-text-primary, CanvasText);
+}
+
+body { overflow: auto }
+
+.telemetry-orb {
+  min-height: 100%;
+  display: grid;
+  grid-template-rows: minmax(220px, 1fr) auto;
+  background: var(--rh-bg-app, Canvas);
+}
+
+.telemetry-orb:not(.compact) .orb-visual { min-height: 220px; height: 60vh; overflow: hidden }
+
+.orb-reading, .telemetry-orb:not(.compact) { color-scheme: light dark }
+
+.orb-reading {
+  padding: 16px 24px;
+  display: grid;
+  gap: 8px;
+  background: var(--rh-bg-surface, Canvas);
+  border-top: 1px solid var(--rh-border-default, ButtonBorder);
+}
+
+.orb-reading strong { font-size: 1.15rem }
+/* `currentColor` when the token is absent: the state WORD and the ring dot
+   already carry the distinction, and a hue we cannot place on a surface we do
+   not know would be a contrast failure rather than a signal. */
+.status-offline, .status-stale, .status-unknown { color: var(--rh-text-warning, currentColor) }
+/* The board numbers (E353) sit under the reading as secondary text. */
+.orb-reading__board { color: var(--rh-text-secondary, inherit) }
+
+/* ---- the disclosure ---- */
+
+.orb-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  justify-self: start;
+  min-height: 32px;
+  padding: 4px 12px;
+  border: 1px solid var(--rh-border-default, ButtonBorder);
+  border-radius: 999px;
+  background: var(--rh-bg-elevated, ButtonFace);
+  color: var(--rh-text-secondary, ButtonText);
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.orb-chip:hover { background: var(--rh-bg-surface-hover, ButtonFace) }
+/* Withheld at rail width: the same indicator, with nothing to press. */
+.orb-chip--static { cursor: default }
+.orb-chip--static:hover { background: var(--rh-bg-elevated, ButtonFace) }
+.orb-chip:focus-visible { outline: 2px solid var(--rh-accent-color, Highlight); outline-offset: 2px }
+
+/* Shape, not only hue: `unsure` is a ring. A colour-blind reader and a forced
+   colours reader both still see that "we do not know" is not "nothing runs". */
+.orb-chip__dot { flex: 0 0 auto; width: 10px; height: 10px; border-radius: 50% }
+.orb-chip__dot--active { background: var(--rh-status-success, Highlight) }
+.orb-chip__dot--idle { background: var(--rh-text-tertiary, GrayText) }
+.orb-chip__dot--unsure { background: transparent; border: 2px solid var(--rh-status-warning, currentColor) }
+
+.orb-panel {
+  margin: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--rh-border-default, ButtonBorder);
+  border-radius: var(--rh-radius-md, 0.75rem);
+  background: var(--rh-bg-elevated, Canvas);
+  color: var(--rh-text-primary, CanvasText);
+  font-size: 0.85rem;
+  overflow: auto;
+}
+
+.orb-panel[hidden] { display: none }
+.orb-panel:focus-visible { outline: 2px solid var(--rh-accent-color, Highlight); outline-offset: -2px }
+.orb-panel dl { display: grid; grid-template-columns: 1fr 1.4fr; gap: 4px 8px; margin: 8px 0 0 }
+.orb-panel dt { color: var(--rh-text-tertiary, GrayText) }
+.orb-panel dd { margin: 0 }
+/* A row groups one term with its value; on the full page it is transparent to the grid. */
+.orb-panel__row { display: contents }
+.orb-panel p { max-width: 60ch; font-size: 0.8rem; line-height: 1.45 }
+.orb-panel__status { margin: 0 0 6px; display: flex; gap: 6px; flex-wrap: wrap }
+
+/* ---- compact: the sidebar widget ---- */
+
+.telemetry-orb.compact {
+  position: relative;
+  display: block;
+  height: 100%;
+  min-height: 0;
+  background: transparent;
+}
+
+.compact .orb-visual { position: absolute; inset: 0; height: 100%; min-height: 0; overflow: hidden }
+
+/* The reading layer covers the orb but does not take its pointer events: the
+   engine's cursor dodge reads mousemove on the canvas underneath. */
+.compact .orb-reading {
+  position: absolute;
+  inset: 0;
+  display: block;
+  padding: 0;
+  background: none;
+  border: 0;
+  pointer-events: none;
+}
+
+.compact .orb-chip {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  z-index: 2;
+  pointer-events: auto;
+  width: 32px;
+  min-width: 32px;
+  height: 32px;
+  padding: 0;
+  border-radius: 50%;
+}
+
+.compact .orb-panel {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: auto;
+  border-radius: 0;
+  padding: 8px 10px 42px;
+  font-size: 11px;
+  line-height: 1.35;
+}
+
+.compact .orb-panel p { font-size: 10px }
+.compact .orb-panel select { max-width: 100%; font-size: 11px }
+.compact .orb-panel__status strong { font-size: 13px }
+/* In the sidebar each row is one run-in line, "Board queue: 2 waiting Tasks":
+   two 1fr columns at 138-215px wrapped every long value to three or four lines
+   (O-1 repair; measured by tests/dom-drill.mjs). */
+.compact .orb-panel__rows { display: block; margin: 6px 0 0 }
+.compact .orb-panel__row { display: block; margin: 0 0 2px }
+.compact .orb-panel__row dt, .compact .orb-panel__row dd { display: inline }
+.compact .orb-panel__row dt::after { content: ": " }
+.orb-panel__readings[hidden], .orb-panel__about-view[hidden], .orb-panel__about[hidden] { display: none }
+.compact .orb-panel__note { margin: 6px 0 0 }
+
+/* The switch between the panel's two views (O-1 repair). It sits in the foot
+   band the compact panel already reserves for the chip (padding-bottom 42px),
+   left of the chip, so it adds no height to either view. */
+.compact .orb-panel__about {
+  position: absolute;
+  left: 6px;
+  bottom: 6px;
+  z-index: 2;
+  max-width: calc(100% - 52px);
+  min-height: 24px;
+  padding: 2px 10px;
+  border: 1px solid var(--rh-border-default, ButtonBorder);
+  border-radius: 999px;
+  background: var(--rh-bg-elevated, ButtonFace);
+  color: var(--rh-text-secondary, ButtonText);
+  font: inherit;
+  font-size: 10px;
+  line-height: 1.2;
+  text-align: left;
+  cursor: pointer;
+  pointer-events: auto;
+}
+.compact .orb-panel__about:hover { background: var(--rh-bg-surface-hover, ButtonFace) }
+.compact .orb-panel__about:focus-visible { outline: 2px solid var(--rh-accent-color, Highlight); outline-offset: 2px }
+
+/* ---- motion ---- */
+
+.static-orb {
+  width: 38%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #93ffff, #0aa0a8 50%, #173855);
+  margin: 10% auto;
+}
+
+.compact .static-orb {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: auto;
+  height: 64%;
+  margin: 0;
+  transform: translate(-50%, -50%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important }
+}
+
+/* The host's own preference (`data-reduced-motion`, mirrored by App.tsx) stops
+   CSS motion that the OS media query would have allowed. */
+:root[data-reduced-motion="reduce"] * { animation: none !important; transition: none !important }
+
+@media (forced-colors: active) {
+  .orb-chip, .orb-panel__about { background: Canvas; color: CanvasText; border: 1px solid CanvasText }
+  .orb-chip__dot--active { background: Highlight }
+  .orb-chip__dot--idle { background: CanvasText }
+  .orb-chip__dot--unsure { background: Canvas; border: 2px solid CanvasText }
+  .orb-panel { background: Canvas; color: CanvasText; border: 1px solid CanvasText }
+  .static-orb { background: Highlight }
+}

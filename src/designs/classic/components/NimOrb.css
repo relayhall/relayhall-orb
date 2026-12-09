@@ -1,0 +1,128 @@
+/* ============================================
+   NIM ORB v2 — Organic, alive, bioluminescent
+   With flowing tentacles inspired by The Machine
+   ============================================ */
+
+.nim-orb-v2 {
+  position: relative;
+  transition: transform 0.3s cubic-bezier(0.25, 0.1, 0.25, 1);
+  will-change: transform;
+  cursor: pointer;
+  /* CRITICAL: Allow tentacles to extend BEYOND container */
+  overflow: visible;
+  /* High z-index so tentacles render above other content */
+  z-index: 1000;
+}
+
+.nim-orb-v2__svg {
+  /* Make SVG larger than container to allow tentacle extension */
+  /* Tentacles can reach 500px+ from center, so SVG needs to be huge */
+  width: 1200px;
+  height: 1200px;
+  overflow: visible;
+  /* Center the orb visually - viewBox 0-100 is the orb, rest is tentacle space */
+  /* Position so the orb (at ~50,50 in viewBox) is centered on the container */
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  /* Don't block mouse events on the tentacle area */
+  pointer-events: none;
+}
+
+/* Only the orb itself should be interactive */
+.nim-orb-v2__svg > g:not(.nim-orb-v2__tentacles) {
+  pointer-events: auto;
+}
+
+/* ---- Layer base styles ---- */
+
+.nim-orb-v2__outer {
+  transition: fill-opacity 1s ease;
+}
+
+.nim-orb-v2__mid {
+  transition: fill-opacity 0.9s ease;
+}
+
+.nim-orb-v2__core {
+  transition: fill-opacity 0.8s ease;
+}
+
+.nim-orb-v2__core-glow {
+  transition: opacity 0.8s ease;
+}
+
+.nim-orb-v2__ring {
+  transition: opacity 0.8s ease;
+}
+
+.nim-orb-v2__particle {
+  transition: opacity 0.6s ease;
+}
+
+/* ---- Tentacles ---- */
+
+.nim-orb-v2__tentacles {
+  pointer-events: none;
+}
+
+.nim-orb-v2__tentacle-particle {
+  will-change: cx, cy, opacity, r;
+  /* Subtle glow effect via mix-blend-mode */
+  mix-blend-mode: screen;
+}
+
+/* ---- State colour shifts via CSS filters ---- */
+
+/* Error: amber/orange tint */
+.nim-orb-v2--error .nim-orb-v2__mid {
+  fill: #F59E0B !important;
+  fill-opacity: 0.5;
+}
+
+.nim-orb-v2--error .nim-orb-v2__core {
+  fill: #FCD34D !important;
+  fill-opacity: 0.9;
+}
+
+.nim-orb-v2--error .nim-orb-v2__core-glow {
+  fill: #F59E0B !important;
+  opacity: 0.5;
+}
+
+.nim-orb-v2--error .nim-orb-v2__outer {
+  fill: #F59E0B !important;
+  fill-opacity: 0.15;
+}
+
+.nim-orb-v2--error .nim-orb-v2__tentacle-particle {
+  fill: #F59E0B !important;
+}
+
+/* Thinking: purple tint intensifies */
+.nim-orb-v2--thinking .nim-orb-v2__outer {
+  fill-opacity: 0.3;
+}
+
+.nim-orb-v2--thinking .nim-orb-v2__tentacle-particle {
+  filter: saturate(1.2);
+}
+
+/* Tool-use: brighter, more energetic */
+.nim-orb-v2--tool-use .nim-orb-v2__core-glow {
+  opacity: 0.5;
+}
+
+.nim-orb-v2--tool-use .nim-orb-v2__mid {
+  fill-opacity: 0.7;
+}
+
+.nim-orb-v2--tool-use .nim-orb-v2__tentacle-particle {
+  filter: brightness(1.3);
+}
+
+/* Typing: rhythmic subtle pulse */
+.nim-orb-v2--typing .nim-orb-v2__tentacle-particle {
+  transition: opacity 0.1s ease;
+}

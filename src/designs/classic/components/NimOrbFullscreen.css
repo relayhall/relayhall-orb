@@ -1,0 +1,184 @@
+/* ============================================
+   NIM ORB FULLSCREEN — Award-winning animation
+   Dramatic centerpiece with ethereal glow
+   ============================================ */
+
+.nim-orb-fullscreen-wrapper {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  z-index: 1;
+}
+
+/* Background particle canvas */
+.nim-orb-fullscreen-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Main orb container */
+.nim-orb-fullscreen {
+  position: relative;
+  width: min(70vw, 70vh);
+  height: min(70vw, 70vh);
+  max-width: 800px;
+  max-height: 800px;
+  transition: transform 0.15s cubic-bezier(0.25, 0.1, 0.25, 1);
+  will-change: transform;
+  cursor: pointer;
+  overflow: visible;
+  z-index: 10;
+}
+
+.nim-orb-fullscreen__svg {
+  width: 2000px;
+  height: 2000px;
+  overflow: visible;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.nim-orb-fullscreen__svg > g:not(.nim-orb-fullscreen__tentacles) {
+  pointer-events: auto;
+}
+
+/* ---- Layer transitions ---- */
+
+.nim-orb-fullscreen__outer {
+  transition: fill-opacity 1.2s ease;
+}
+
+.nim-orb-fullscreen__mid {
+  transition: fill-opacity 1s ease;
+}
+
+.nim-orb-fullscreen__core {
+  transition: fill-opacity 0.9s ease;
+}
+
+.nim-orb-fullscreen__core-glow {
+  transition: opacity 0.9s ease;
+}
+
+/* ---- Tentacles ---- */
+
+.nim-orb-fullscreen__tentacles {
+  pointer-events: none;
+}
+
+.nim-orb-fullscreen__tentacle-particle {
+  will-change: cx, cy, opacity, r;
+  mix-blend-mode: screen;
+}
+
+/* ---- State color shifts ---- */
+
+/* Error: amber/orange tint */
+.nim-orb-fullscreen--error .nim-orb-fullscreen__mid {
+  fill: #F59E0B !important;
+  fill-opacity: 0.55;
+}
+
+.nim-orb-fullscreen--error .nim-orb-fullscreen__core {
+  fill: #FCD34D !important;
+  fill-opacity: 0.92;
+}
+
+.nim-orb-fullscreen--error .nim-orb-fullscreen__core-glow {
+  fill: #F59E0B !important;
+  opacity: 0.55;
+}
+
+.nim-orb-fullscreen--error .nim-orb-fullscreen__outer {
+  fill: #F59E0B !important;
+  fill-opacity: 0.18;
+}
+
+.nim-orb-fullscreen--error .nim-orb-fullscreen__tentacle-particle {
+  fill: #F59E0B !important;
+}
+
+/* Thinking: purple tint intensifies */
+.nim-orb-fullscreen--thinking .nim-orb-fullscreen__outer {
+  fill-opacity: 0.35;
+}
+
+.nim-orb-fullscreen--thinking .nim-orb-fullscreen__tentacle-particle {
+  filter: saturate(1.3);
+}
+
+/* Tool-use: brighter, more energetic */
+.nim-orb-fullscreen--tool-use .nim-orb-fullscreen__core-glow {
+  opacity: 0.55;
+}
+
+.nim-orb-fullscreen--tool-use .nim-orb-fullscreen__mid {
+  fill-opacity: 0.75;
+}
+
+.nim-orb-fullscreen--tool-use .nim-orb-fullscreen__tentacle-particle {
+  filter: brightness(1.35);
+}
+
+/* Typing: rhythmic pulse */
+.nim-orb-fullscreen--typing .nim-orb-fullscreen__tentacle-particle {
+  transition: opacity 0.08s ease;
+}
+
+/* ---- Hover effect ---- */
+.nim-orb-fullscreen:hover {
+  transform: scale(1.02);
+}
+
+.nim-orb-fullscreen:active {
+  transform: scale(0.98);
+}
+
+/* ---- Responsive adjustments ---- */
+@media (max-width: 768px) {
+  .nim-orb-fullscreen {
+    width: min(85vw, 85vh);
+    height: min(85vw, 85vh);
+  }
+  
+  .nim-orb-fullscreen__svg {
+    width: 1400px;
+    height: 1400px;
+  }
+}
+
+@media (max-width: 480px) {
+  .nim-orb-fullscreen {
+    width: min(90vw, 90vh);
+    height: min(90vw, 90vh);
+  }
+  
+  .nim-orb-fullscreen__svg {
+    width: 1200px;
+    height: 1200px;
+  }
+}
+
+/* ---- Reduced motion ---- */
+@media (prefers-reduced-motion: reduce) {
+  .nim-orb-fullscreen,
+  .nim-orb-fullscreen__outer,
+  .nim-orb-fullscreen__mid,
+  .nim-orb-fullscreen__core,
+  .nim-orb-fullscreen__core-glow,
+  .nim-orb-fullscreen__tentacle-particle {
+    transition-duration: 0s !important;
+  }
+}

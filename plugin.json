@@ -1,0 +1,119 @@
+{
+  "name": "relayhall-orb",
+  "version": "3.1.1",
+  "description": "RelayHall Activity Status orb: nebula while agents work, RH mark when idle, with selectable brand designs and Classic mode",
+  "docker": {
+    "image": "relayhall-orb:3.1.1",
+    "build": ".",
+    "environment": {
+      "PORT": "3030"
+    }
+  },
+  "api": {
+    "base_path": "/plugins/relayhall-orb",
+    "internal_port": 3030,
+    "health": "/health"
+  },
+  "ui": {
+    "enabled": true,
+    "sidebar": [
+      {
+        "label": "Orb",
+        "icon": "circle",
+        "path": "/relayhall-orb"
+      }
+    ],
+    "routes": [
+      {
+        "path": "/relayhall-orb",
+        "proxy_to": "/"
+      },
+      {
+        "path": "/relayhall-orb/widget",
+        "proxy_to": "/widget"
+      },
+      {
+        "path": "/relayhall-orb/avatar",
+        "proxy_to": "/widget"
+      }
+    ],
+    "embedding": "proxy",
+    "sidebar_widget": {
+      "path": "/widget",
+      "height": 224
+    },
+    "settings_schema": [
+      {
+        "key": "design",
+        "label": "Orb design",
+        "help": "Choose the sidebar activity orb visual style. RelayHall is the default teal nebula and RH mark; Classic keeps the original particle orb.",
+        "type": "enum",
+        "options": [
+          {
+            "value": "relayhall",
+            "label": "RelayHall (Nebula)"
+          },
+          {
+            "value": "classic",
+            "label": "Classic"
+          }
+        ],
+        "default": "relayhall",
+        "scope": "account_overridable"
+      },
+      {
+        "key": "motion",
+        "label": "Orb motion",
+        "help": "Control orb animation intensity. Full runs at 30 fps when active; Gentle halves particle density and frame rate; Still shows the static mark.",
+        "type": "enum",
+        "options": [
+          {
+            "value": "full",
+            "label": "Full"
+          },
+          {
+            "value": "gentle",
+            "label": "Gentle"
+          },
+          {
+            "value": "still",
+            "label": "Still"
+          }
+        ],
+        "default": "full",
+        "scope": "account_overridable"
+      },
+      {
+        "key": "orphan-horizon-hours",
+        "label": "Orphan horizon (hours)",
+        "help": "A session with no observation for longer than this is counted as orphaned: it is said in the details panel, never shown as live, and no longer holds the Orb at Stale. Finished sessions are never orphaned. RelayHall lists only sessions from its default window of the last 7 days, so at 168 hours none is orphaned.",
+        "type": "integer",
+        "min": 1,
+        "max": 168,
+        "default": 24,
+        "scope": "account_overridable"
+      },
+      {
+        "key": "quiet-after-minutes",
+        "label": "Quiet after (minutes)",
+        "help": "A session with no observation for this long is counted as quiet rather than active. When nothing else is active, quiet sessions make the Orb read Stale. At most 9: RelayHall itself reports a session it has not seen for 9 minutes as stale.",
+        "type": "integer",
+        "min": 1,
+        "max": 9,
+        "default": 5,
+        "scope": "account_overridable"
+      }
+    ]
+  },
+  "author": "RelayHall Contributors",
+  "license": "MIT",
+  "schema_version": "rh.plugin/1",
+  "relayhall": {
+    "api_version": 1,
+    "trust": "installed",
+    "capabilities": [
+      "telemetry.sessions",
+      "usage.quotas"
+    ]
+  }
+}

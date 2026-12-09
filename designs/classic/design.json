@@ -1,0 +1,29 @@
+{
+  "format": "rh.orb.design/1",
+  "id": "classic",
+  "label": "Classic",
+  "markAlt": "Classic Orb",
+  "licence": "MIT",
+  "palette": {
+    "relay-dark": {
+      "particles": ["#14b8a6", "#2dd4bf", "#5eead4"],
+      "mark": "token:text-accent",
+      "bloom": true
+    },
+    "relay-light": {
+      "particles": ["#14b8a6", "#2dd4bf", "#5eead4"],
+      "mark": "#5eead4",
+      "bloom": true
+    },
+    "high-contrast": {
+      "particles": ["#5eead4", "#ffffff"],
+      "mark": "#ffffff",
+      "bloom": false
+    }
+  },
+  "motion": {
+    "nebula": "cloud",
+    "morphMs": 1600,
+    "markFit": 0.62
+  }
+}

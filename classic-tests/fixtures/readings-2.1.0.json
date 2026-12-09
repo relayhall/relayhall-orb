@@ -1,0 +1,1406 @@
+{
+ "offline-no-bridge": {
+  "view": {
+   "state": "offline",
+   "active": null,
+   "orphaned": null,
+   "staleSessions": null,
+   "board": {
+    "queue": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "offline"
+    },
+    "throughput": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "offline"
+    }
+   },
+   "capped": false,
+   "metricSource": null,
+   "metricObservedAt": null,
+   "metricWindowSeconds": null,
+   "energy": 0,
+   "overflow": 0,
+   "queue": null,
+   "throughput": null,
+   "observedAt": null,
+   "payload": {
+    "ts": 1792400400000,
+    "connected": false,
+    "source": "poll",
+    "signalEnergy": 0,
+    "main": {
+     "state": "waiting"
+    },
+    "agents": []
+   }
+  },
+  "status": "Offline · Activity unknown",
+  "board": "Board: queue not reported · handbacks not reported",
+  "orphaned": "Unknown",
+  "quiet": "Unknown",
+  "rows": [
+   [
+    "Queue depth",
+    "Unknown — not reported or stale"
+   ],
+   [
+    "Throughput",
+    "Unknown — no fresh measured rate"
+   ],
+   [
+    "Quiet sessions",
+    "Unknown"
+   ],
+   [
+    "Orphaned sessions",
+    "Unknown"
+   ],
+   [
+    "Board queue",
+    "Not reported — no host observation"
+   ],
+   [
+    "Board handbacks",
+    "Not reported — no host observation"
+   ]
+  ],
+  "compact": "<section class=\"orb-reading orb-reading--compact\" aria-label=\"Orb telemetry\"><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Offline · Activity unknown\" aria-label=\"Offline · Activity unknown. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--unsure\" aria-hidden=\"true\"></span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><p class=\"orb-panel__status\"><strong class=\"status-offline\">Offline</strong><span>Activity unknown</span></p><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported — no host observation</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported — no host observation</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\" hidden=\"\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>No host observation</dd></div></dl><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div><button type=\"button\" class=\"orb-panel__about\" aria-controls=\"orb-telemetry-about\" aria-expanded=\"false\" hidden=\"\">About these numbers</button></section>",
+  "full": "<section class=\"orb-reading\" aria-label=\"Orb telemetry\"><strong class=\"status-offline\">Offline</strong><span>Activity unknown</span><span class=\"orb-reading__board\">Board: queue not reported · handbacks not reported</span><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Offline · Activity unknown\" aria-label=\"Offline · Activity unknown. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--unsure\" aria-hidden=\"true\"></span><span class=\"orb-chip__text\">Telemetry details</span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Activity</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported — no host observation</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported — no host observation</dd></div><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>No host observation</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\"><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div></section>"
+ },
+ "offline-silent-host": {
+  "view": {
+   "state": "offline",
+   "active": null,
+   "orphaned": null,
+   "staleSessions": null,
+   "board": {
+    "queue": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "offline"
+    },
+    "throughput": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "offline"
+    }
+   },
+   "capped": false,
+   "metricSource": null,
+   "metricObservedAt": null,
+   "metricWindowSeconds": null,
+   "energy": 0,
+   "overflow": 0,
+   "queue": null,
+   "throughput": null,
+   "observedAt": "2026-10-19T08:59:29.000Z",
+   "payload": {
+    "ts": 1792400400000,
+    "connected": false,
+    "source": "poll",
+    "signalEnergy": 0,
+    "main": {
+     "state": "waiting"
+    },
+    "agents": []
+   }
+  },
+  "status": "Offline · Activity unknown",
+  "board": "Board: queue not reported · handbacks not reported",
+  "orphaned": "Unknown",
+  "quiet": "Unknown",
+  "rows": [
+   [
+    "Queue depth",
+    "Unknown — not reported or stale"
+   ],
+   [
+    "Throughput",
+    "Unknown — no fresh measured rate"
+   ],
+   [
+    "Quiet sessions",
+    "Unknown"
+   ],
+   [
+    "Orphaned sessions",
+    "Unknown"
+   ],
+   [
+    "Board queue",
+    "Not reported — no host observation"
+   ],
+   [
+    "Board handbacks",
+    "Not reported — no host observation"
+   ]
+  ],
+  "compact": "<section class=\"orb-reading orb-reading--compact\" aria-label=\"Orb telemetry\"><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Offline · Activity unknown\" aria-label=\"Offline · Activity unknown. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--unsure\" aria-hidden=\"true\"></span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><p class=\"orb-panel__status\"><strong class=\"status-offline\">Offline</strong><span>Activity unknown</span></p><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported — no host observation</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported — no host observation</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\" hidden=\"\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T08:59:29.000Z</dd></div></dl><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div><button type=\"button\" class=\"orb-panel__about\" aria-controls=\"orb-telemetry-about\" aria-expanded=\"false\" hidden=\"\">About these numbers</button></section>",
+  "full": "<section class=\"orb-reading\" aria-label=\"Orb telemetry\"><strong class=\"status-offline\">Offline</strong><span>Activity unknown</span><span class=\"orb-reading__board\">Board: queue not reported · handbacks not reported</span><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Offline · Activity unknown\" aria-label=\"Offline · Activity unknown. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--unsure\" aria-hidden=\"true\"></span><span class=\"orb-chip__text\">Telemetry details</span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Activity</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported — no host observation</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported — no host observation</dd></div><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T08:59:29.000Z</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\"><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div></section>"
+ },
+ "projection-stale": {
+  "view": {
+   "state": "stale",
+   "active": null,
+   "orphaned": null,
+   "staleSessions": null,
+   "board": {
+    "queue": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "not-reported"
+    },
+    "throughput": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "not-reported"
+    }
+   },
+   "capped": false,
+   "metricSource": null,
+   "metricObservedAt": null,
+   "metricWindowSeconds": null,
+   "energy": 0,
+   "overflow": 0,
+   "queue": null,
+   "throughput": null,
+   "observedAt": "2026-10-19T08:59:15.000Z",
+   "payload": {
+    "ts": 1792400400000,
+    "connected": true,
+    "source": "poll",
+    "signalEnergy": 0,
+    "main": {
+     "state": "waiting"
+    },
+    "agents": []
+   }
+  },
+  "status": "Stale · Activity unknown",
+  "board": "Board: queue not reported · handbacks not reported",
+  "orphaned": "Unknown",
+  "quiet": "Unknown",
+  "rows": [
+   [
+    "Queue depth",
+    "Unknown — not reported or stale"
+   ],
+   [
+    "Throughput",
+    "Unknown — no fresh measured rate"
+   ],
+   [
+    "Quiet sessions",
+    "Unknown"
+   ],
+   [
+    "Orphaned sessions",
+    "Unknown"
+   ],
+   [
+    "Board queue",
+    "Not reported"
+   ],
+   [
+    "Board handbacks",
+    "Not reported"
+   ]
+  ],
+  "compact": "<section class=\"orb-reading orb-reading--compact\" aria-label=\"Orb telemetry\"><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Stale · Activity unknown\" aria-label=\"Stale · Activity unknown. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--unsure\" aria-hidden=\"true\"></span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><p class=\"orb-panel__status\"><strong class=\"status-stale\">Stale</strong><span>Activity unknown</span></p><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\" hidden=\"\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T08:59:15.000Z</dd></div></dl><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div><button type=\"button\" class=\"orb-panel__about\" aria-controls=\"orb-telemetry-about\" aria-expanded=\"false\" hidden=\"\">About these numbers</button></section>",
+  "full": "<section class=\"orb-reading\" aria-label=\"Orb telemetry\"><strong class=\"status-stale\">Stale</strong><span>Activity unknown</span><span class=\"orb-reading__board\">Board: queue not reported · handbacks not reported</span><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Stale · Activity unknown\" aria-label=\"Stale · Activity unknown. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--unsure\" aria-hidden=\"true\"></span><span class=\"orb-chip__text\">Telemetry details</span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Activity</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T08:59:15.000Z</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\"><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div></section>"
+ },
+ "unknown-no-session-list": {
+  "view": {
+   "state": "unknown",
+   "active": null,
+   "orphaned": null,
+   "staleSessions": null,
+   "board": {
+    "queue": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "not-reported"
+    },
+    "throughput": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "not-reported"
+    }
+   },
+   "capped": false,
+   "metricSource": null,
+   "metricObservedAt": null,
+   "metricWindowSeconds": null,
+   "energy": 0,
+   "overflow": 0,
+   "queue": null,
+   "throughput": null,
+   "observedAt": "2026-10-19T09:00:00.000Z",
+   "payload": {
+    "ts": 1792400400000,
+    "connected": true,
+    "source": "poll",
+    "signalEnergy": 0,
+    "main": {
+     "state": "waiting"
+    },
+    "agents": []
+   }
+  },
+  "status": "Unknown · Activity unknown",
+  "board": "Board: queue not reported · handbacks not reported",
+  "orphaned": "Unknown",
+  "quiet": "Unknown",
+  "rows": [
+   [
+    "Queue depth",
+    "Unknown — not reported or stale"
+   ],
+   [
+    "Throughput",
+    "Unknown — no fresh measured rate"
+   ],
+   [
+    "Quiet sessions",
+    "Unknown"
+   ],
+   [
+    "Orphaned sessions",
+    "Unknown"
+   ],
+   [
+    "Board queue",
+    "Not reported"
+   ],
+   [
+    "Board handbacks",
+    "Not reported"
+   ]
+  ],
+  "compact": "<section class=\"orb-reading orb-reading--compact\" aria-label=\"Orb telemetry\"><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Unknown · Activity unknown\" aria-label=\"Unknown · Activity unknown. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--unsure\" aria-hidden=\"true\"></span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><p class=\"orb-panel__status\"><strong class=\"status-unknown\">Unknown</strong><span>Activity unknown</span></p><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\" hidden=\"\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div><button type=\"button\" class=\"orb-panel__about\" aria-controls=\"orb-telemetry-about\" aria-expanded=\"false\" hidden=\"\">About these numbers</button></section>",
+  "full": "<section class=\"orb-reading\" aria-label=\"Orb telemetry\"><strong class=\"status-unknown\">Unknown</strong><span>Activity unknown</span><span class=\"orb-reading__board\">Board: queue not reported · handbacks not reported</span><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Unknown · Activity unknown\" aria-label=\"Unknown · Activity unknown. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--unsure\" aria-hidden=\"true\"></span><span class=\"orb-chip__text\">Telemetry details</span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Activity</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\"><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div></section>"
+ },
+ "idle-empty": {
+  "view": {
+   "state": "idle",
+   "active": 0,
+   "orphaned": 0,
+   "staleSessions": 0,
+   "board": {
+    "queue": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "not-reported"
+    },
+    "throughput": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "not-reported"
+    }
+   },
+   "capped": false,
+   "metricSource": null,
+   "metricObservedAt": null,
+   "metricWindowSeconds": null,
+   "energy": 0,
+   "overflow": 0,
+   "queue": null,
+   "throughput": null,
+   "observedAt": "2026-10-19T09:00:00.000Z",
+   "payload": {
+    "ts": 1792400400000,
+    "connected": true,
+    "source": "poll",
+    "signalEnergy": 0,
+    "main": {
+     "state": "idle"
+    },
+    "agents": []
+   }
+  },
+  "status": "Idle · 0 observed active sessions",
+  "board": "Board: queue not reported · handbacks not reported",
+  "orphaned": "None",
+  "quiet": "None",
+  "rows": [
+   [
+    "Queue depth",
+    "Unknown — not reported or stale"
+   ],
+   [
+    "Throughput",
+    "Unknown — no fresh measured rate"
+   ],
+   [
+    "Quiet sessions",
+    "None"
+   ],
+   [
+    "Orphaned sessions",
+    "None"
+   ],
+   [
+    "Board queue",
+    "Not reported"
+   ],
+   [
+    "Board handbacks",
+    "Not reported"
+   ]
+  ],
+  "compact": "<section class=\"orb-reading orb-reading--compact\" aria-label=\"Orb telemetry\"><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Idle · 0 observed active sessions\" aria-label=\"Idle · 0 observed active sessions. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--idle\" aria-hidden=\"true\"></span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><p class=\"orb-panel__status\"><strong class=\"status-idle\">Idle</strong><span>0 observed active sessions</span></p><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\" hidden=\"\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div><button type=\"button\" class=\"orb-panel__about\" aria-controls=\"orb-telemetry-about\" aria-expanded=\"false\" hidden=\"\">About these numbers</button></section>",
+  "full": "<section class=\"orb-reading\" aria-label=\"Orb telemetry\"><strong class=\"status-idle\">Idle</strong><span>0 observed active sessions</span><span class=\"orb-reading__board\">Board: queue not reported · handbacks not reported</span><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Idle · 0 observed active sessions\" aria-label=\"Idle · 0 observed active sessions. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--idle\" aria-hidden=\"true\"></span><span class=\"orb-chip__text\">Telemetry details</span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Activity</dt><dd>0 observed sessions</dd></div><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\"><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div></section>"
+ },
+ "idle-finished-only": {
+  "view": {
+   "state": "idle",
+   "active": 0,
+   "orphaned": 0,
+   "staleSessions": 0,
+   "board": {
+    "queue": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "not-reported"
+    },
+    "throughput": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "not-reported"
+    }
+   },
+   "capped": false,
+   "metricSource": null,
+   "metricObservedAt": null,
+   "metricWindowSeconds": null,
+   "energy": 0,
+   "overflow": 0,
+   "queue": null,
+   "throughput": null,
+   "observedAt": "2026-10-19T09:00:00.000Z",
+   "payload": {
+    "ts": 1792400400000,
+    "connected": true,
+    "source": "poll",
+    "signalEnergy": 0,
+    "main": {
+     "state": "idle"
+    },
+    "agents": []
+   }
+  },
+  "status": "Idle · 0 observed active sessions",
+  "board": "Board: queue not reported · handbacks not reported",
+  "orphaned": "None",
+  "quiet": "None",
+  "rows": [
+   [
+    "Queue depth",
+    "Unknown — not reported or stale"
+   ],
+   [
+    "Throughput",
+    "Unknown — no fresh measured rate"
+   ],
+   [
+    "Quiet sessions",
+    "None"
+   ],
+   [
+    "Orphaned sessions",
+    "None"
+   ],
+   [
+    "Board queue",
+    "Not reported"
+   ],
+   [
+    "Board handbacks",
+    "Not reported"
+   ]
+  ],
+  "compact": "<section class=\"orb-reading orb-reading--compact\" aria-label=\"Orb telemetry\"><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Idle · 0 observed active sessions\" aria-label=\"Idle · 0 observed active sessions. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--idle\" aria-hidden=\"true\"></span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><p class=\"orb-panel__status\"><strong class=\"status-idle\">Idle</strong><span>0 observed active sessions</span></p><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\" hidden=\"\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div><button type=\"button\" class=\"orb-panel__about\" aria-controls=\"orb-telemetry-about\" aria-expanded=\"false\" hidden=\"\">About these numbers</button></section>",
+  "full": "<section class=\"orb-reading\" aria-label=\"Orb telemetry\"><strong class=\"status-idle\">Idle</strong><span>0 observed active sessions</span><span class=\"orb-reading__board\">Board: queue not reported · handbacks not reported</span><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Idle · 0 observed active sessions\" aria-label=\"Idle · 0 observed active sessions. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--idle\" aria-hidden=\"true\"></span><span class=\"orb-chip__text\">Telemetry details</span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Activity</dt><dd>0 observed sessions</dd></div><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\"><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div></section>"
+ },
+ "active-one": {
+  "view": {
+   "state": "active",
+   "active": 1,
+   "orphaned": 0,
+   "staleSessions": 0,
+   "board": {
+    "queue": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "not-reported"
+    },
+    "throughput": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "not-reported"
+    }
+   },
+   "capped": false,
+   "metricSource": null,
+   "metricObservedAt": null,
+   "metricWindowSeconds": null,
+   "energy": 0.14285714285714285,
+   "overflow": 0,
+   "queue": null,
+   "throughput": null,
+   "observedAt": "2026-10-19T09:00:00.000Z",
+   "payload": {
+    "ts": 1792400400000,
+    "connected": true,
+    "source": "poll",
+    "signalEnergy": 0.14285714285714285,
+    "main": {
+     "state": "thinking"
+    },
+    "agents": [
+     {
+      "key": "[\"connector-a\",\"claude-code\",\"a\"]",
+      "label": "Session 1",
+      "state": "running"
+     }
+    ]
+   }
+  },
+  "status": "Active · 1 observed active session",
+  "board": "Board: queue not reported · handbacks not reported",
+  "orphaned": "None",
+  "quiet": "None",
+  "rows": [
+   [
+    "Queue depth",
+    "Unknown — not reported or stale"
+   ],
+   [
+    "Throughput",
+    "Unknown — no fresh measured rate"
+   ],
+   [
+    "Quiet sessions",
+    "None"
+   ],
+   [
+    "Orphaned sessions",
+    "None"
+   ],
+   [
+    "Board queue",
+    "Not reported"
+   ],
+   [
+    "Board handbacks",
+    "Not reported"
+   ]
+  ],
+  "compact": "<section class=\"orb-reading orb-reading--compact\" aria-label=\"Orb telemetry\"><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Active · 1 observed active session\" aria-label=\"Active · 1 observed active session. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--active\" aria-hidden=\"true\"></span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><p class=\"orb-panel__status\"><strong class=\"status-active\">Active</strong><span>1 observed active session</span></p><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\" hidden=\"\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div><button type=\"button\" class=\"orb-panel__about\" aria-controls=\"orb-telemetry-about\" aria-expanded=\"false\" hidden=\"\">About these numbers</button></section>",
+  "full": "<section class=\"orb-reading\" aria-label=\"Orb telemetry\"><strong class=\"status-active\">Active</strong><span>1 observed active session</span><span class=\"orb-reading__board\">Board: queue not reported · handbacks not reported</span><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Active · 1 observed active session\" aria-label=\"Active · 1 observed active session. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--active\" aria-hidden=\"true\"></span><span class=\"orb-chip__text\">Telemetry details</span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Activity</dt><dd>1 observed sessions</dd></div><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\"><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div></section>"
+ },
+ "active-overflow": {
+  "view": {
+   "state": "active",
+   "active": 9,
+   "orphaned": 0,
+   "staleSessions": 0,
+   "board": {
+    "queue": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "not-reported"
+    },
+    "throughput": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "not-reported"
+    }
+   },
+   "capped": false,
+   "metricSource": null,
+   "metricObservedAt": null,
+   "metricWindowSeconds": null,
+   "energy": 1,
+   "overflow": 2,
+   "queue": null,
+   "throughput": null,
+   "observedAt": "2026-10-19T09:00:00.000Z",
+   "payload": {
+    "ts": 1792400400000,
+    "connected": true,
+    "source": "poll",
+    "signalEnergy": 1,
+    "main": {
+     "state": "thinking"
+    },
+    "agents": [
+     {
+      "key": "[\"connector-a\",\"claude-code\",\"a0\"]",
+      "label": "Session 1",
+      "state": "running"
+     },
+     {
+      "key": "[\"connector-a\",\"claude-code\",\"a1\"]",
+      "label": "Session 2",
+      "state": "running"
+     },
+     {
+      "key": "[\"connector-a\",\"claude-code\",\"a2\"]",
+      "label": "Session 3",
+      "state": "running"
+     },
+     {
+      "key": "[\"connector-a\",\"claude-code\",\"a3\"]",
+      "label": "Session 4",
+      "state": "running"
+     },
+     {
+      "key": "[\"connector-a\",\"claude-code\",\"a4\"]",
+      "label": "Session 5",
+      "state": "running"
+     },
+     {
+      "key": "[\"connector-a\",\"claude-code\",\"a5\"]",
+      "label": "Session 6",
+      "state": "running"
+     },
+     {
+      "key": "[\"connector-a\",\"claude-code\",\"a6\"]",
+      "label": "Session 7",
+      "state": "running"
+     }
+    ]
+   }
+  },
+  "status": "Active · 9 observed active sessions · +2 beyond visual cap",
+  "board": "Board: queue not reported · handbacks not reported",
+  "orphaned": "None",
+  "quiet": "None",
+  "rows": [
+   [
+    "Queue depth",
+    "Unknown — not reported or stale"
+   ],
+   [
+    "Throughput",
+    "Unknown — no fresh measured rate"
+   ],
+   [
+    "Quiet sessions",
+    "None"
+   ],
+   [
+    "Orphaned sessions",
+    "None"
+   ],
+   [
+    "Board queue",
+    "Not reported"
+   ],
+   [
+    "Board handbacks",
+    "Not reported"
+   ]
+  ],
+  "compact": "<section class=\"orb-reading orb-reading--compact\" aria-label=\"Orb telemetry\"><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Active · 9 observed active sessions · +2 beyond visual cap\" aria-label=\"Active · 9 observed active sessions · +2 beyond visual cap. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--active\" aria-hidden=\"true\"></span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><p class=\"orb-panel__status\"><strong class=\"status-active\">Active</strong><span>9 observed active sessions · +2 beyond visual cap</span></p><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\" hidden=\"\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div><button type=\"button\" class=\"orb-panel__about\" aria-controls=\"orb-telemetry-about\" aria-expanded=\"false\" hidden=\"\">About these numbers</button></section>",
+  "full": "<section class=\"orb-reading\" aria-label=\"Orb telemetry\"><strong class=\"status-active\">Active</strong><span>9 observed active sessions · +2 beyond visual cap</span><span class=\"orb-reading__board\">Board: queue not reported · handbacks not reported</span><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Active · 9 observed active sessions · +2 beyond visual cap\" aria-label=\"Active · 9 observed active sessions · +2 beyond visual cap. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--active\" aria-hidden=\"true\"></span><span class=\"orb-chip__text\">Telemetry details</span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Activity</dt><dd>9 observed sessions</dd></div><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\"><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div></section>"
+ },
+ "stale-quiet": {
+  "view": {
+   "state": "stale",
+   "active": 0,
+   "orphaned": 0,
+   "staleSessions": 2,
+   "board": {
+    "queue": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "not-reported"
+    },
+    "throughput": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "not-reported"
+    }
+   },
+   "capped": false,
+   "metricSource": null,
+   "metricObservedAt": null,
+   "metricWindowSeconds": null,
+   "energy": 0,
+   "overflow": 0,
+   "queue": null,
+   "throughput": null,
+   "observedAt": "2026-10-19T09:00:00.000Z",
+   "payload": {
+    "ts": 1792400400000,
+    "connected": true,
+    "source": "poll",
+    "signalEnergy": 0,
+    "main": {
+     "state": "waiting"
+    },
+    "agents": []
+   }
+  },
+  "status": "Stale · 0 observed active sessions",
+  "board": "Board: queue not reported · handbacks not reported",
+  "orphaned": "None",
+  "quiet": "2 not observed for over 5 minutes",
+  "rows": [
+   [
+    "Queue depth",
+    "Unknown — not reported or stale"
+   ],
+   [
+    "Throughput",
+    "Unknown — no fresh measured rate"
+   ],
+   [
+    "Quiet sessions",
+    "2 not observed for over 5 minutes"
+   ],
+   [
+    "Orphaned sessions",
+    "None"
+   ],
+   [
+    "Board queue",
+    "Not reported"
+   ],
+   [
+    "Board handbacks",
+    "Not reported"
+   ]
+  ],
+  "compact": "<section class=\"orb-reading orb-reading--compact\" aria-label=\"Orb telemetry\"><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Stale · 0 observed active sessions\" aria-label=\"Stale · 0 observed active sessions. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--unsure\" aria-hidden=\"true\"></span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><p class=\"orb-panel__status\"><strong class=\"status-stale\">Stale</strong><span>0 observed active sessions</span></p><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>2 not observed for over 5 minutes</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\" hidden=\"\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div><button type=\"button\" class=\"orb-panel__about\" aria-controls=\"orb-telemetry-about\" aria-expanded=\"false\" hidden=\"\">About these numbers</button></section>",
+  "full": "<section class=\"orb-reading\" aria-label=\"Orb telemetry\"><strong class=\"status-stale\">Stale</strong><span>0 observed active sessions</span><span class=\"orb-reading__board\">Board: queue not reported · handbacks not reported</span><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Stale · 0 observed active sessions\" aria-label=\"Stale · 0 observed active sessions. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--unsure\" aria-hidden=\"true\"></span><span class=\"orb-chip__text\">Telemetry details</span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Activity</dt><dd>0 observed sessions</dd></div><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>2 not observed for over 5 minutes</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\"><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div></section>"
+ },
+ "orphaned-only": {
+  "view": {
+   "state": "idle",
+   "active": 0,
+   "orphaned": 3,
+   "staleSessions": 0,
+   "board": {
+    "queue": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "not-reported"
+    },
+    "throughput": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "not-reported"
+    }
+   },
+   "capped": false,
+   "metricSource": null,
+   "metricObservedAt": null,
+   "metricWindowSeconds": null,
+   "energy": 0,
+   "overflow": 0,
+   "queue": null,
+   "throughput": null,
+   "observedAt": "2026-10-19T09:00:00.000Z",
+   "payload": {
+    "ts": 1792400400000,
+    "connected": true,
+    "source": "poll",
+    "signalEnergy": 0,
+    "main": {
+     "state": "idle"
+    },
+    "agents": []
+   }
+  },
+  "status": "Idle · 0 observed active sessions",
+  "board": "Board: queue not reported · handbacks not reported",
+  "orphaned": "3 with no observation for over 24 h — not shown as live",
+  "quiet": "None",
+  "rows": [
+   [
+    "Queue depth",
+    "Unknown — not reported or stale"
+   ],
+   [
+    "Throughput",
+    "Unknown — no fresh measured rate"
+   ],
+   [
+    "Quiet sessions",
+    "None"
+   ],
+   [
+    "Orphaned sessions",
+    "3 with no observation for over 24 h — not shown as live"
+   ],
+   [
+    "Board queue",
+    "Not reported"
+   ],
+   [
+    "Board handbacks",
+    "Not reported"
+   ]
+  ],
+  "compact": "<section class=\"orb-reading orb-reading--compact\" aria-label=\"Orb telemetry\"><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Idle · 0 observed active sessions\" aria-label=\"Idle · 0 observed active sessions. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--idle\" aria-hidden=\"true\"></span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><p class=\"orb-panel__status\"><strong class=\"status-idle\">Idle</strong><span>0 observed active sessions</span></p><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>3 with no observation for over 24 h — not shown as live</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\" hidden=\"\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div><button type=\"button\" class=\"orb-panel__about\" aria-controls=\"orb-telemetry-about\" aria-expanded=\"false\" hidden=\"\">About these numbers</button></section>",
+  "full": "<section class=\"orb-reading\" aria-label=\"Orb telemetry\"><strong class=\"status-idle\">Idle</strong><span>0 observed active sessions</span><span class=\"orb-reading__board\">Board: queue not reported · handbacks not reported</span><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Idle · 0 observed active sessions\" aria-label=\"Idle · 0 observed active sessions. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--idle\" aria-hidden=\"true\"></span><span class=\"orb-chip__text\">Telemetry details</span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Activity</dt><dd>0 observed sessions</dd></div><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>3 with no observation for over 24 h — not shown as live</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\"><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div></section>"
+ },
+ "orphan-horizon-boundary": {
+  "view": {
+   "state": "stale",
+   "active": 0,
+   "orphaned": 1,
+   "staleSessions": 1,
+   "board": {
+    "queue": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "not-reported"
+    },
+    "throughput": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "not-reported"
+    }
+   },
+   "capped": false,
+   "metricSource": null,
+   "metricObservedAt": null,
+   "metricWindowSeconds": null,
+   "energy": 0,
+   "overflow": 0,
+   "queue": null,
+   "throughput": null,
+   "observedAt": "2026-10-19T09:00:00.000Z",
+   "payload": {
+    "ts": 1792400400000,
+    "connected": true,
+    "source": "poll",
+    "signalEnergy": 0,
+    "main": {
+     "state": "waiting"
+    },
+    "agents": []
+   }
+  },
+  "status": "Stale · 0 observed active sessions",
+  "board": "Board: queue not reported · handbacks not reported",
+  "orphaned": "1 with no observation for over 24 h — not shown as live",
+  "quiet": "1 not observed for over 5 minutes",
+  "rows": [
+   [
+    "Queue depth",
+    "Unknown — not reported or stale"
+   ],
+   [
+    "Throughput",
+    "Unknown — no fresh measured rate"
+   ],
+   [
+    "Quiet sessions",
+    "1 not observed for over 5 minutes"
+   ],
+   [
+    "Orphaned sessions",
+    "1 with no observation for over 24 h — not shown as live"
+   ],
+   [
+    "Board queue",
+    "Not reported"
+   ],
+   [
+    "Board handbacks",
+    "Not reported"
+   ]
+  ],
+  "compact": "<section class=\"orb-reading orb-reading--compact\" aria-label=\"Orb telemetry\"><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Stale · 0 observed active sessions\" aria-label=\"Stale · 0 observed active sessions. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--unsure\" aria-hidden=\"true\"></span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><p class=\"orb-panel__status\"><strong class=\"status-stale\">Stale</strong><span>0 observed active sessions</span></p><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>1 not observed for over 5 minutes</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>1 with no observation for over 24 h — not shown as live</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\" hidden=\"\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div><button type=\"button\" class=\"orb-panel__about\" aria-controls=\"orb-telemetry-about\" aria-expanded=\"false\" hidden=\"\">About these numbers</button></section>",
+  "full": "<section class=\"orb-reading\" aria-label=\"Orb telemetry\"><strong class=\"status-stale\">Stale</strong><span>0 observed active sessions</span><span class=\"orb-reading__board\">Board: queue not reported · handbacks not reported</span><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Stale · 0 observed active sessions\" aria-label=\"Stale · 0 observed active sessions. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--unsure\" aria-hidden=\"true\"></span><span class=\"orb-chip__text\">Telemetry details</span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Activity</dt><dd>0 observed sessions</dd></div><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>1 not observed for over 5 minutes</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>1 with no observation for over 24 h — not shown as live</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\"><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div></section>"
+ },
+ "active-with-orphans": {
+  "view": {
+   "state": "active",
+   "active": 1,
+   "orphaned": 1,
+   "staleSessions": 0,
+   "board": {
+    "queue": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "not-reported"
+    },
+    "throughput": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "not-reported"
+    }
+   },
+   "capped": false,
+   "metricSource": null,
+   "metricObservedAt": null,
+   "metricWindowSeconds": null,
+   "energy": 0.14285714285714285,
+   "overflow": 0,
+   "queue": null,
+   "throughput": null,
+   "observedAt": "2026-10-19T09:00:00.000Z",
+   "payload": {
+    "ts": 1792400400000,
+    "connected": true,
+    "source": "poll",
+    "signalEnergy": 0.14285714285714285,
+    "main": {
+     "state": "thinking"
+    },
+    "agents": [
+     {
+      "key": "[\"connector-a\",\"claude-code\",\"live\"]",
+      "label": "Session 1",
+      "state": "running"
+     }
+    ]
+   }
+  },
+  "status": "Active · 1 observed active session",
+  "board": "Board: queue not reported · handbacks not reported",
+  "orphaned": "1 with no observation for over 24 h — not shown as live",
+  "quiet": "None",
+  "rows": [
+   [
+    "Queue depth",
+    "Unknown — not reported or stale"
+   ],
+   [
+    "Throughput",
+    "Unknown — no fresh measured rate"
+   ],
+   [
+    "Quiet sessions",
+    "None"
+   ],
+   [
+    "Orphaned sessions",
+    "1 with no observation for over 24 h — not shown as live"
+   ],
+   [
+    "Board queue",
+    "Not reported"
+   ],
+   [
+    "Board handbacks",
+    "Not reported"
+   ]
+  ],
+  "compact": "<section class=\"orb-reading orb-reading--compact\" aria-label=\"Orb telemetry\"><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Active · 1 observed active session\" aria-label=\"Active · 1 observed active session. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--active\" aria-hidden=\"true\"></span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><p class=\"orb-panel__status\"><strong class=\"status-active\">Active</strong><span>1 observed active session</span></p><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>1 with no observation for over 24 h — not shown as live</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\" hidden=\"\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div><button type=\"button\" class=\"orb-panel__about\" aria-controls=\"orb-telemetry-about\" aria-expanded=\"false\" hidden=\"\">About these numbers</button></section>",
+  "full": "<section class=\"orb-reading\" aria-label=\"Orb telemetry\"><strong class=\"status-active\">Active</strong><span>1 observed active session</span><span class=\"orb-reading__board\">Board: queue not reported · handbacks not reported</span><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Active · 1 observed active session\" aria-label=\"Active · 1 observed active session. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--active\" aria-hidden=\"true\"></span><span class=\"orb-chip__text\">Telemetry details</span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Activity</dt><dd>1 observed sessions</dd></div><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>1 with no observation for over 24 h — not shown as live</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\"><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div></section>"
+ },
+ "board-reported": {
+  "view": {
+   "state": "idle",
+   "active": 0,
+   "orphaned": 0,
+   "staleSessions": 0,
+   "board": {
+    "queue": {
+     "value": 2,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": "2026-10-19T08:59:55.000Z",
+     "reason": "reported"
+    },
+    "throughput": {
+     "value": 0.05,
+     "count": 3,
+     "windowSeconds": 3600,
+     "observedAt": "2026-10-19T08:59:55.000Z",
+     "reason": "reported"
+    }
+   },
+   "capped": false,
+   "metricSource": null,
+   "metricObservedAt": null,
+   "metricWindowSeconds": null,
+   "energy": 0,
+   "overflow": 0,
+   "queue": null,
+   "throughput": null,
+   "observedAt": "2026-10-19T09:00:00.000Z",
+   "payload": {
+    "ts": 1792400400000,
+    "connected": true,
+    "source": "poll",
+    "signalEnergy": 0,
+    "main": {
+     "state": "idle"
+    },
+    "agents": []
+   }
+  },
+  "status": "Idle · 0 observed active sessions",
+  "board": "Board: 2 waiting Tasks · 3 handbacks in the last hour",
+  "orphaned": "None",
+  "quiet": "None",
+  "rows": [
+   [
+    "Queue depth",
+    "Unknown — not reported or stale"
+   ],
+   [
+    "Throughput",
+    "Unknown — no fresh measured rate"
+   ],
+   [
+    "Quiet sessions",
+    "None"
+   ],
+   [
+    "Orphaned sessions",
+    "None"
+   ],
+   [
+    "Board queue",
+    "2 waiting Tasks"
+   ],
+   [
+    "Board handbacks",
+    "3 handbacks in the last hour (0.05 jobs/minute)"
+   ]
+  ],
+  "compact": "<section class=\"orb-reading orb-reading--compact\" aria-label=\"Orb telemetry\"><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Idle · 0 observed active sessions\" aria-label=\"Idle · 0 observed active sessions. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--idle\" aria-hidden=\"true\"></span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><p class=\"orb-panel__status\"><strong class=\"status-idle\">Idle</strong><span>0 observed active sessions</span></p><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>2 waiting Tasks</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>3 handbacks in the last hour (0.05 jobs/minute)</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\" hidden=\"\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div><button type=\"button\" class=\"orb-panel__about\" aria-controls=\"orb-telemetry-about\" aria-expanded=\"false\" hidden=\"\">About these numbers</button></section>",
+  "full": "<section class=\"orb-reading\" aria-label=\"Orb telemetry\"><strong class=\"status-idle\">Idle</strong><span>0 observed active sessions</span><span class=\"orb-reading__board\">Board: 2 waiting Tasks · 3 handbacks in the last hour</span><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Idle · 0 observed active sessions\" aria-label=\"Idle · 0 observed active sessions. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--idle\" aria-hidden=\"true\"></span><span class=\"orb-chip__text\">Telemetry details</span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Activity</dt><dd>0 observed sessions</dd></div><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>2 waiting Tasks</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>3 handbacks in the last hour (0.05 jobs/minute)</dd></div><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\"><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div></section>"
+ },
+ "board-measured-zero": {
+  "view": {
+   "state": "idle",
+   "active": 0,
+   "orphaned": 0,
+   "staleSessions": 0,
+   "board": {
+    "queue": {
+     "value": 0,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": "2026-10-19T08:59:55.000Z",
+     "reason": "reported"
+    },
+    "throughput": {
+     "value": 0,
+     "count": 0,
+     "windowSeconds": 3600,
+     "observedAt": "2026-10-19T08:59:55.000Z",
+     "reason": "reported"
+    }
+   },
+   "capped": false,
+   "metricSource": null,
+   "metricObservedAt": null,
+   "metricWindowSeconds": null,
+   "energy": 0,
+   "overflow": 0,
+   "queue": null,
+   "throughput": null,
+   "observedAt": "2026-10-19T09:00:00.000Z",
+   "payload": {
+    "ts": 1792400400000,
+    "connected": true,
+    "source": "poll",
+    "signalEnergy": 0,
+    "main": {
+     "state": "idle"
+    },
+    "agents": []
+   }
+  },
+  "status": "Idle · 0 observed active sessions",
+  "board": "Board: 0 waiting Tasks · 0 handbacks in the last hour",
+  "orphaned": "None",
+  "quiet": "None",
+  "rows": [
+   [
+    "Queue depth",
+    "Unknown — not reported or stale"
+   ],
+   [
+    "Throughput",
+    "Unknown — no fresh measured rate"
+   ],
+   [
+    "Quiet sessions",
+    "None"
+   ],
+   [
+    "Orphaned sessions",
+    "None"
+   ],
+   [
+    "Board queue",
+    "0 waiting Tasks"
+   ],
+   [
+    "Board handbacks",
+    "0 handbacks in the last hour (0 jobs/minute)"
+   ]
+  ],
+  "compact": "<section class=\"orb-reading orb-reading--compact\" aria-label=\"Orb telemetry\"><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Idle · 0 observed active sessions\" aria-label=\"Idle · 0 observed active sessions. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--idle\" aria-hidden=\"true\"></span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><p class=\"orb-panel__status\"><strong class=\"status-idle\">Idle</strong><span>0 observed active sessions</span></p><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>0 waiting Tasks</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>0 handbacks in the last hour (0 jobs/minute)</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\" hidden=\"\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div><button type=\"button\" class=\"orb-panel__about\" aria-controls=\"orb-telemetry-about\" aria-expanded=\"false\" hidden=\"\">About these numbers</button></section>",
+  "full": "<section class=\"orb-reading\" aria-label=\"Orb telemetry\"><strong class=\"status-idle\">Idle</strong><span>0 observed active sessions</span><span class=\"orb-reading__board\">Board: 0 waiting Tasks · 0 handbacks in the last hour</span><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Idle · 0 observed active sessions\" aria-label=\"Idle · 0 observed active sessions. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--idle\" aria-hidden=\"true\"></span><span class=\"orb-chip__text\">Telemetry details</span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Activity</dt><dd>0 observed sessions</dd></div><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>0 waiting Tasks</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>0 handbacks in the last hour (0 jobs/minute)</dd></div><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\"><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div></section>"
+ },
+ "board-caller-reach": {
+  "view": {
+   "state": "idle",
+   "active": 0,
+   "orphaned": 0,
+   "staleSessions": 0,
+   "board": {
+    "queue": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "caller-reach"
+    },
+    "throughput": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "caller-reach"
+    }
+   },
+   "capped": false,
+   "metricSource": null,
+   "metricObservedAt": null,
+   "metricWindowSeconds": null,
+   "energy": 0,
+   "overflow": 0,
+   "queue": null,
+   "throughput": null,
+   "observedAt": "2026-10-19T09:00:00.000Z",
+   "payload": {
+    "ts": 1792400400000,
+    "connected": true,
+    "source": "poll",
+    "signalEnergy": 0,
+    "main": {
+     "state": "idle"
+    },
+    "agents": []
+   }
+  },
+  "status": "Idle · 0 observed active sessions",
+  "board": "Board: queue not reported · handbacks not reported",
+  "orphaned": "None",
+  "quiet": "None",
+  "rows": [
+   [
+    "Queue depth",
+    "Unknown — not reported or stale"
+   ],
+   [
+    "Throughput",
+    "Unknown — no fresh measured rate"
+   ],
+   [
+    "Quiet sessions",
+    "None"
+   ],
+   [
+    "Orphaned sessions",
+    "None"
+   ],
+   [
+    "Board queue",
+    "Not reported — outside this connection's reach"
+   ],
+   [
+    "Board handbacks",
+    "Not reported — outside this connection's reach"
+   ]
+  ],
+  "compact": "<section class=\"orb-reading orb-reading--compact\" aria-label=\"Orb telemetry\"><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Idle · 0 observed active sessions\" aria-label=\"Idle · 0 observed active sessions. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--idle\" aria-hidden=\"true\"></span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><p class=\"orb-panel__status\"><strong class=\"status-idle\">Idle</strong><span>0 observed active sessions</span></p><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported — outside this connection&#x27;s reach</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported — outside this connection&#x27;s reach</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\" hidden=\"\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div><button type=\"button\" class=\"orb-panel__about\" aria-controls=\"orb-telemetry-about\" aria-expanded=\"false\" hidden=\"\">About these numbers</button></section>",
+  "full": "<section class=\"orb-reading\" aria-label=\"Orb telemetry\"><strong class=\"status-idle\">Idle</strong><span>0 observed active sessions</span><span class=\"orb-reading__board\">Board: queue not reported · handbacks not reported</span><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Idle · 0 observed active sessions\" aria-label=\"Idle · 0 observed active sessions. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--idle\" aria-hidden=\"true\"></span><span class=\"orb-chip__text\">Telemetry details</span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Activity</dt><dd>0 observed sessions</dd></div><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported — outside this connection&#x27;s reach</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported — outside this connection&#x27;s reach</dd></div><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\"><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div></section>"
+ },
+ "board-unavailable": {
+  "view": {
+   "state": "idle",
+   "active": 0,
+   "orphaned": 0,
+   "staleSessions": 0,
+   "board": {
+    "queue": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "unavailable"
+    },
+    "throughput": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "unavailable"
+    }
+   },
+   "capped": false,
+   "metricSource": null,
+   "metricObservedAt": null,
+   "metricWindowSeconds": null,
+   "energy": 0,
+   "overflow": 0,
+   "queue": null,
+   "throughput": null,
+   "observedAt": "2026-10-19T09:00:00.000Z",
+   "payload": {
+    "ts": 1792400400000,
+    "connected": true,
+    "source": "poll",
+    "signalEnergy": 0,
+    "main": {
+     "state": "idle"
+    },
+    "agents": []
+   }
+  },
+  "status": "Idle · 0 observed active sessions",
+  "board": "Board: queue not reported · handbacks not reported",
+  "orphaned": "None",
+  "quiet": "None",
+  "rows": [
+   [
+    "Queue depth",
+    "Unknown — not reported or stale"
+   ],
+   [
+    "Throughput",
+    "Unknown — no fresh measured rate"
+   ],
+   [
+    "Quiet sessions",
+    "None"
+   ],
+   [
+    "Orphaned sessions",
+    "None"
+   ],
+   [
+    "Board queue",
+    "Not reported — the board could not count it"
+   ],
+   [
+    "Board handbacks",
+    "Not reported — the board could not count it"
+   ]
+  ],
+  "compact": "<section class=\"orb-reading orb-reading--compact\" aria-label=\"Orb telemetry\"><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Idle · 0 observed active sessions\" aria-label=\"Idle · 0 observed active sessions. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--idle\" aria-hidden=\"true\"></span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><p class=\"orb-panel__status\"><strong class=\"status-idle\">Idle</strong><span>0 observed active sessions</span></p><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported — the board could not count it</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported — the board could not count it</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\" hidden=\"\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div><button type=\"button\" class=\"orb-panel__about\" aria-controls=\"orb-telemetry-about\" aria-expanded=\"false\" hidden=\"\">About these numbers</button></section>",
+  "full": "<section class=\"orb-reading\" aria-label=\"Orb telemetry\"><strong class=\"status-idle\">Idle</strong><span>0 observed active sessions</span><span class=\"orb-reading__board\">Board: queue not reported · handbacks not reported</span><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Idle · 0 observed active sessions\" aria-label=\"Idle · 0 observed active sessions. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--idle\" aria-hidden=\"true\"></span><span class=\"orb-chip__text\">Telemetry details</span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Activity</dt><dd>0 observed sessions</dd></div><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported — the board could not count it</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported — the board could not count it</dd></div><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\"><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div></section>"
+ },
+ "board-stale": {
+  "view": {
+   "state": "idle",
+   "active": 0,
+   "orphaned": 0,
+   "staleSessions": 0,
+   "board": {
+    "queue": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "stale"
+    },
+    "throughput": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "stale"
+    }
+   },
+   "capped": false,
+   "metricSource": null,
+   "metricObservedAt": null,
+   "metricWindowSeconds": null,
+   "energy": 0,
+   "overflow": 0,
+   "queue": null,
+   "throughput": null,
+   "observedAt": "2026-10-19T09:00:00.000Z",
+   "payload": {
+    "ts": 1792400400000,
+    "connected": true,
+    "source": "poll",
+    "signalEnergy": 0,
+    "main": {
+     "state": "idle"
+    },
+    "agents": []
+   }
+  },
+  "status": "Idle · 0 observed active sessions",
+  "board": "Board: queue not reported · handbacks not reported",
+  "orphaned": "None",
+  "quiet": "None",
+  "rows": [
+   [
+    "Queue depth",
+    "Unknown — not reported or stale"
+   ],
+   [
+    "Throughput",
+    "Unknown — no fresh measured rate"
+   ],
+   [
+    "Quiet sessions",
+    "None"
+   ],
+   [
+    "Orphaned sessions",
+    "None"
+   ],
+   [
+    "Board queue",
+    "Not reported — measurement stale"
+   ],
+   [
+    "Board handbacks",
+    "Not reported — measurement stale"
+   ]
+  ],
+  "compact": "<section class=\"orb-reading orb-reading--compact\" aria-label=\"Orb telemetry\"><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Idle · 0 observed active sessions\" aria-label=\"Idle · 0 observed active sessions. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--idle\" aria-hidden=\"true\"></span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><p class=\"orb-panel__status\"><strong class=\"status-idle\">Idle</strong><span>0 observed active sessions</span></p><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported — measurement stale</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported — measurement stale</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\" hidden=\"\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div><button type=\"button\" class=\"orb-panel__about\" aria-controls=\"orb-telemetry-about\" aria-expanded=\"false\" hidden=\"\">About these numbers</button></section>",
+  "full": "<section class=\"orb-reading\" aria-label=\"Orb telemetry\"><strong class=\"status-idle\">Idle</strong><span>0 observed active sessions</span><span class=\"orb-reading__board\">Board: queue not reported · handbacks not reported</span><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Idle · 0 observed active sessions\" aria-label=\"Idle · 0 observed active sessions. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--idle\" aria-hidden=\"true\"></span><span class=\"orb-chip__text\">Telemetry details</span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Activity</dt><dd>0 observed sessions</dd></div><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported — measurement stale</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported — measurement stale</dd></div><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\"><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div></section>"
+ },
+ "board-absent": {
+  "view": {
+   "state": "active",
+   "active": 1,
+   "orphaned": 0,
+   "staleSessions": 0,
+   "board": {
+    "queue": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "not-reported"
+    },
+    "throughput": {
+     "value": null,
+     "count": null,
+     "windowSeconds": null,
+     "observedAt": null,
+     "reason": "not-reported"
+    }
+   },
+   "capped": false,
+   "metricSource": null,
+   "metricObservedAt": null,
+   "metricWindowSeconds": null,
+   "energy": 0.14285714285714285,
+   "overflow": 0,
+   "queue": null,
+   "throughput": null,
+   "observedAt": "2026-10-19T09:00:00.000Z",
+   "payload": {
+    "ts": 1792400400000,
+    "connected": true,
+    "source": "poll",
+    "signalEnergy": 0.14285714285714285,
+    "main": {
+     "state": "thinking"
+    },
+    "agents": [
+     {
+      "key": "[\"connector-a\",\"claude-code\",\"a\"]",
+      "label": "Session 1",
+      "state": "running"
+     }
+    ]
+   }
+  },
+  "status": "Active · 1 observed active session",
+  "board": "Board: queue not reported · handbacks not reported",
+  "orphaned": "None",
+  "quiet": "None",
+  "rows": [
+   [
+    "Queue depth",
+    "Unknown — not reported or stale"
+   ],
+   [
+    "Throughput",
+    "Unknown — no fresh measured rate"
+   ],
+   [
+    "Quiet sessions",
+    "None"
+   ],
+   [
+    "Orphaned sessions",
+    "None"
+   ],
+   [
+    "Board queue",
+    "Not reported"
+   ],
+   [
+    "Board handbacks",
+    "Not reported"
+   ]
+  ],
+  "compact": "<section class=\"orb-reading orb-reading--compact\" aria-label=\"Orb telemetry\"><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Active · 1 observed active session\" aria-label=\"Active · 1 observed active session. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--active\" aria-hidden=\"true\"></span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><p class=\"orb-panel__status\"><strong class=\"status-active\">Active</strong><span>1 observed active session</span></p><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\" hidden=\"\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div><button type=\"button\" class=\"orb-panel__about\" aria-controls=\"orb-telemetry-about\" aria-expanded=\"false\" hidden=\"\">About these numbers</button></section>",
+  "full": "<section class=\"orb-reading\" aria-label=\"Orb telemetry\"><strong class=\"status-active\">Active</strong><span>1 observed active session</span><span class=\"orb-reading__board\">Board: queue not reported · handbacks not reported</span><button type=\"button\" class=\"orb-chip\" aria-expanded=\"false\" aria-controls=\"orb-telemetry-details\" title=\"Active · 1 observed active session\" aria-label=\"Active · 1 observed active session. Show telemetry details\"><span class=\"orb-chip__dot orb-chip__dot--active\" aria-hidden=\"true\"></span><span class=\"orb-chip__text\">Telemetry details</span></button><div class=\"orb-panel\" id=\"orb-telemetry-details\" role=\"group\" aria-label=\"Orb telemetry details\" tabindex=\"0\" hidden=\"\"><div class=\"orb-panel__readings\"><dl class=\"orb-panel__rows\"><div class=\"orb-panel__row\"><dt>Activity</dt><dd>1 observed sessions</dd></div><div class=\"orb-panel__row\"><dt>Queue depth</dt><dd>Unknown — not reported or stale</dd></div><div class=\"orb-panel__row\"><dt>Throughput</dt><dd>Unknown — no fresh measured rate</dd></div><div class=\"orb-panel__row\"><dt>Quiet sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Orphaned sessions</dt><dd>None</dd></div><div class=\"orb-panel__row\"><dt>Board queue</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Board handbacks</dt><dd>Not reported</dd></div><div class=\"orb-panel__row\"><dt>Metric source</dt><dd>No source selected</dd></div><div class=\"orb-panel__row\"><dt>Metric observed</dt><dd>Unknown</dd></div><div class=\"orb-panel__row\"><dt>Projection observed</dt><dd>2026-10-19T09:00:00.000Z</dd></div></dl></div><div class=\"orb-panel__about-view\" id=\"orb-telemetry-about\"><p class=\"orb-panel__note\">Only your scoped RelayHall telemetry. Activity is a bounded session projection, not an estate-wide total. Motion blends available activity, queue and measured throughput; absent signals stay unknown. Board numbers count your own Account&#x27;s armed To-Do Tasks and the last hour&#x27;s handbacks to Review; they are shown, not animated. A session with no observation for over 24 hours is orphaned and never shown as live.</p></div></div></section>"
+ }
+}

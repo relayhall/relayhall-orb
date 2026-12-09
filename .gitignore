@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.test-build/
+.classic-test-build/
+.DS_Store
+*.log
+designs/custom/

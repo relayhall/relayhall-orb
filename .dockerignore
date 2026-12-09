@@ -1,0 +1,8 @@
+node_modules
+.git
+.test-build
+dist
+classic-tests
+tests
+*.md
+!THIRD_PARTY_NOTICES.md

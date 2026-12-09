@@ -1,0 +1,31 @@
+{
+  "name": "relayhall-orb",
+  "version": "3.1.1",
+  "description": "RelayHall Activity Status orb: teal nebula while agents work, RH mark when idle, with selectable brand designs and Classic mode",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "relayhall-orb": "./bin/relayhall-orb.mjs"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "node tests/run-all.mjs",
+    "test:unit": "node --test tests/orbState.test.mjs tests/morph.test.mjs tests/validator.test.mjs tests/contrast.test.mjs tests/bridge.test.mjs",
+    "test:classic": "node classic-tests/run.cjs",
+    "design": "node bin/relayhall-orb.mjs design"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.55",
+    "@types/react-dom": "^18.2.19",
+    "@vitejs/plugin-react": "^4.2.1",
+    "typescript": "^5.2.2",
+    "vite": "^5.1.0"
+  }
+}

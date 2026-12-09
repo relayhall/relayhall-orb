@@ -1,0 +1,353 @@
+/**
+ * NimOrb WebGL Styles
+ * GPU-accelerated particle orb visualization
+ */
+
+.nim-orb-webgl {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.nim-orb-webgl__canvas {
+  /* Transparent background - particles only */
+  background: transparent;
+  
+  /* Smooth cursor for interaction */
+  cursor: pointer;
+  
+  /* Prevent selection */
+  user-select: none;
+  -webkit-user-select: none;
+  
+  /* GPU acceleration hint */
+  will-change: contents;
+  
+  /* Anti-aliasing */
+  image-rendering: optimizeQuality;
+}
+
+/* Glow effect container */
+.nim-orb-webgl::before {
+  content: '';
+  position: absolute;
+  width: 80%;
+  height: 80%;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(0, 201, 167, 0.15) 0%,
+    rgba(0, 212, 255, 0.08) 40%,
+    transparent 70%
+  );
+  filter: blur(30px);
+  pointer-events: none;
+  animation: nim-orb-webgl-pulse 4s ease-in-out infinite;
+}
+
+/* Ambient glow animation */
+@keyframes nim-orb-webgl-pulse {
+  0%, 100% {
+    opacity: 0.6;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.05);
+  }
+}
+
+/* State-based glow variations */
+.nim-orb-webgl--thinking::before {
+  background: radial-gradient(
+    circle,
+    rgba(139, 92, 246, 0.2) 0%,
+    rgba(0, 201, 167, 0.1) 40%,
+    transparent 70%
+  );
+  animation: nim-orb-webgl-think 2s ease-in-out infinite;
+}
+
+@keyframes nim-orb-webgl-think {
+  0%, 100% {
+    opacity: 0.5;
+    transform: scale(0.95);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.1);
+  }
+}
+
+.nim-orb-webgl--tool-use::before {
+  background: radial-gradient(
+    circle,
+    rgba(0, 212, 255, 0.25) 0%,
+    rgba(0, 201, 167, 0.15) 40%,
+    transparent 70%
+  );
+  animation: nim-orb-webgl-active 1s ease-in-out infinite;
+}
+
+@keyframes nim-orb-webgl-active {
+  0%, 100% {
+    opacity: 0.7;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}
+
+.nim-orb-webgl--error::before {
+  background: radial-gradient(
+    circle,
+    rgba(239, 68, 68, 0.3) 0%,
+    rgba(220, 38, 38, 0.15) 40%,
+    transparent 70%
+  );
+  animation: nim-orb-webgl-error 0.5s ease-in-out infinite;
+}
+
+@keyframes nim-orb-webgl-error {
+  0%, 100% {
+    opacity: 0.6;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+}
+
+/* Fullscreen mode */
+.nim-orb-webgl--fullscreen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 1000;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(0, 10, 15, 0.95) 0%,
+    rgba(0, 5, 10, 0.98) 50%,
+    rgba(0, 0, 5, 1) 100%
+  );
+}
+
+.nim-orb-webgl--fullscreen .nim-orb-webgl__canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* Loading state */
+.nim-orb-webgl--loading {
+  opacity: 0;
+  transition: opacity 0.5s ease-in;
+}
+
+.nim-orb-webgl--ready {
+  opacity: 1;
+}
+
+/* Fallback state (WebGL not supported) */
+.nim-orb-webgl--fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nim-orb-webgl__fallback {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 40px;
+  text-align: center;
+}
+
+.nim-orb-webgl__fallback--visible {
+  display: flex;
+}
+
+.nim-orb-webgl__fallback-orb {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 30% 30%,
+    rgba(0, 201, 167, 0.4) 0%,
+    rgba(0, 212, 255, 0.2) 40%,
+    rgba(139, 92, 246, 0.1) 70%,
+    transparent 100%
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: nim-orb-fallback-pulse 3s ease-in-out infinite;
+}
+
+.nim-orb-webgl__fallback-inner {
+  width: 60%;
+  height: 60%;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 40% 40%,
+    rgba(255, 255, 255, 0.9) 0%,
+    rgba(0, 201, 167, 0.7) 50%,
+    rgba(0, 212, 255, 0.5) 100%
+  );
+  animation: nim-orb-fallback-inner 2s ease-in-out infinite;
+}
+
+.nim-orb-webgl__fallback-inner--thinking {
+  animation-duration: 1.5s;
+  background: radial-gradient(
+    circle at 40% 40%,
+    rgba(255, 255, 255, 0.9) 0%,
+    rgba(139, 92, 246, 0.7) 50%,
+    rgba(0, 201, 167, 0.5) 100%
+  );
+}
+
+.nim-orb-webgl__fallback-inner--tool-use {
+  animation-duration: 0.8s;
+  background: radial-gradient(
+    circle at 40% 40%,
+    rgba(255, 255, 255, 0.95) 0%,
+    rgba(0, 212, 255, 0.8) 50%,
+    rgba(0, 201, 167, 0.6) 100%
+  );
+}
+
+.nim-orb-webgl__fallback-inner--error {
+  animation-duration: 0.5s;
+  background: radial-gradient(
+    circle at 40% 40%,
+    rgba(255, 255, 255, 0.9) 0%,
+    rgba(239, 68, 68, 0.7) 50%,
+    rgba(220, 38, 38, 0.5) 100%
+  );
+}
+
+@keyframes nim-orb-fallback-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 1;
+  }
+}
+
+@keyframes nim-orb-fallback-inner {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(0.95);
+  }
+}
+
+.nim-orb-webgl__fallback-text {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.6);
+  margin: 0;
+  max-width: 300px;
+}
+
+.nim-orb-webgl__fallback-hint {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.4);
+  margin: 0;
+}
+
+/* FPS Counter */
+.nim-orb-webgl__fps {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  padding: 8px 12px;
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 8px;
+  font-family: 'SF Mono', 'Monaco', 'Menlo', monospace;
+  font-size: 12px;
+  backdrop-filter: blur(4px);
+}
+
+.nim-orb-webgl__fps .fps-value {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.nim-orb-webgl__fps .fps-value.good {
+  color: #4ade80;
+}
+
+.nim-orb-webgl__fps .fps-value.medium {
+  color: #fbbf24;
+}
+
+.nim-orb-webgl__fps .fps-value.low {
+  color: #ef4444;
+}
+
+.nim-orb-webgl__fps .particle-count {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 11px;
+}
+
+/* Loading state */
+.nim-orb-webgl__loading {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 13px;
+}
+
+.nim-orb-webgl__loading-spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid rgba(0, 201, 167, 0.2);
+  border-top-color: #00C9A7;
+  border-radius: 50%;
+  animation: nim-orb-loading-spin 0.8s linear infinite;
+}
+
+@keyframes nim-orb-loading-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .nim-orb-webgl::before,
+  .nim-orb-webgl__fallback-orb,
+  .nim-orb-webgl__fallback-inner,
+  .nim-orb-webgl__loading-spinner {
+    animation: none;
+    opacity: 0.5;
+  }
+}
+
+/* High contrast mode adjustments */
+@media (prefers-contrast: high) {
+  .nim-orb-webgl::before {
+    opacity: 0.8;
+  }
+}

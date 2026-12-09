@@ -1,0 +1,29 @@
+{
+  "format": "rh.orb.design/1",
+  "id": "beacon",
+  "label": "Beacon",
+  "markAlt": "Beacon",
+  "licence": "MIT",
+  "palette": {
+    "relay-dark": {
+      "particles": ["#38bdf8", "#0ea5e9", "#bae6fd"],
+      "mark": "#7dd3fc",
+      "bloom": true
+    },
+    "relay-light": {
+      "particles": ["#38bdf8", "#0ea5e9", "#bae6fd"],
+      "mark": "#bae6fd",
+      "bloom": true
+    },
+    "high-contrast": {
+      "particles": ["#7dd3fc", "#ffffff"],
+      "mark": "#ffffff",
+      "bloom": false
+    }
+  },
+  "motion": {
+    "nebula": "cloud",
+    "morphMs": 1400,
+    "markFit": 0.58
+  }
+}

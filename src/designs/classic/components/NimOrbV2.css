@@ -1,0 +1,51 @@
+.nim-orb-v2 {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: transparent;
+}
+
+.nim-orb-v2__canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+}
+
+.nim-orb-v2__fps {
+  position: absolute;
+  bottom: 12px;
+  right: 14px;
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  font-size: 12px;
+  color: rgba(160, 220, 255, 0.75);
+  background: rgba(8, 12, 24, 0.55);
+  padding: 4px 10px;
+  border-radius: 8px;
+  pointer-events: none;
+}
+
+/* CSS fallback when WebGL2 / float buffers are unavailable */
+.nim-orb-v2__fallback {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nim-orb-v2__fallback-orb {
+  width: 38%;
+  aspect-ratio: 1;
+  max-width: 220px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 38% 35%, #00d4ff 0%, #00d4aa 45%, rgba(0, 60, 80, 0.6) 100%);
+  filter: blur(1px);
+  animation: nim-orb-v2-breathe 4.5s ease-in-out infinite;
+}
+
+@keyframes nim-orb-v2-breathe {
+  0%, 100% { transform: scale(1); opacity: 0.85; }
+  50% { transform: scale(1.06); opacity: 1; }
+}

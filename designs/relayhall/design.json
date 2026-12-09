@@ -1,0 +1,29 @@
+{
+  "format": "rh.orb.design/1",
+  "id": "relayhall",
+  "label": "RelayHall (Nebula)",
+  "markAlt": "RelayHall",
+  "licence": "MIT",
+  "palette": {
+    "relay-dark": {
+      "particles": ["#0d9488", "#14b8a6", "#2dd4bf", "#22d3ee", "#99f6e4"],
+      "mark": "token:text-accent",
+      "bloom": true
+    },
+    "relay-light": {
+      "particles": ["#0d9488", "#14b8a6", "#2dd4bf", "#22d3ee", "#99f6e4"],
+      "mark": "#5eead4",
+      "bloom": true
+    },
+    "high-contrast": {
+      "particles": ["#2dd4bf", "#22d3ee", "#5eead4", "#99f6e4", "#ffffff"],
+      "mark": "#ffffff",
+      "bloom": false
+    }
+  },
+  "motion": {
+    "nebula": "spiral",
+    "morphMs": 1600,
+    "markFit": 0.72
+  }
+}
