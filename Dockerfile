@@ -1,5 +1,5 @@
 # Stage 1: Build
-FROM node:20-alpine@sha256:df07c86ee68d21a1c3f41b5d089c78b314331d219eb721c3967638562b9e33b2 AS builder
+FROM node:20-alpine@sha256:fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293 AS builder
 
 WORKDIR /app
 COPY package*.json ./
@@ -11,7 +11,7 @@ ENV VITE_BASE_URL=${VITE_BASE_URL}
 RUN npm run build
 
 # Stage 2: Non-root read-only static runtime
-FROM nginxinc/nginx-unprivileged:1.27-alpine@sha256:36258c9b04a0655d73eb333f01d07a1a272f5ec4a7d5d6741f7216b850927cb4
+FROM nginxinc/nginx-unprivileged:1.27-alpine@sha256:65e3e85dbaed8ba248841d9d58a899b6197106c23cb0ff1a132b7bfe0547e4c0
 
 COPY --chown=101:101 --from=builder /app/dist /usr/share/nginx/html
 COPY --chown=101:101 nginx.conf /etc/nginx/conf.d/default.conf
